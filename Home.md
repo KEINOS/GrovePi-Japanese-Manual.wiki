@@ -1,6 +1,6 @@
 # GrovePi&#043; 日本語マニュアル化プロジェクト
 
-このプロジェクトは、下記を目的とした同人プロジェクトです。GitHubアカウントをお持ちの方であれば自由に参加（編集）して構いません。
+このプロジェクトは、下記を目的とした同人プロジェクトです。GitHubアカウントをお持ちの方であれば[自由に参加（編集）して](https://github.com/KEINOS/GrovePi-Japanese-Manual/wiki#%E5%8F%82%E5%8A%A0%E3%81%AE%E5%9F%BA%E6%9C%AC%E3%83%AB%E3%83%BC%E3%83%AB)構いません。
 + [Seeed Studio]社のGrovePi+に同梱されているユーザーマニュアルの日本語化。
 + 新規で"GrovePi+"と"RaspberryPi3"を購入した人がすぐに遊べるためのTIPSなど。
 + GrobePi+やRaspberryPiに関する資料などの取りまとめ。
