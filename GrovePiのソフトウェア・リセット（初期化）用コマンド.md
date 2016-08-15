@@ -1,6 +1,8 @@
 ## GrovePi+を初期化するコマンド
 `> avrdude -c gpio -p m328p`
 
+参考元：http://www.dexterindustries.com/topic/grove-pi-rst/
+
 ### 実行結果のサンプル（コマンド・ライン）
 
 > pi@raspberrypi:~ $ avrdude -c gpio -p m328p
