@@ -2,7 +2,7 @@
 
 ***
 
-GrovePi+とRaspberryPiの通信のやり取りの主な流れとしては、RaspberryPiからGrovePi+（以下GrovePi）に単純なコマンドを送り、GrovePiは受け取ったコマンドを実行後、次の指示があるまで待機するという動きを繰り返します。
+GrovePi+（以下GrovePi）とRaspberryPiの通信のやり取りの主な流れとしては、RaspberryPiからGrovePiに単純なコマンドを送り、GrovePiは受け取ったコマンドを実行後、次の指示があるまで待機するという動きを繰り返します。
 
 この時のコマンドの送り方ですが、RaspberryPiはGPIOで接続されたGrovePiに、I2Cという通信規格（プロトコル）を使って、指定したアドレスにコマンド・データを書き込むことでGrovePiに指示を与えます。
 
