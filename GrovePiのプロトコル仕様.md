@@ -6,7 +6,7 @@
 
 GrovePi+（以下GrovePi）とRaspberryPiの通信のやり取りは、基本的にRaspberryPiからGrovePiに単純なコマンドを送り、GrovePiは受け取ったコマンドを実行後、次の指示があるまで待機するという動きを繰り返します。
 
-この時のコマンドの送り方ですが、RaspberryPiからGPIOコネクタで接続したGrovePiに[I2C](https://ja.wikipedia.org/wiki/I2C)というシリアル通信方法でGrovePi内のメモリにデータを書き込む事でGrovePiに指示を与えます。GrovePiは、この書き込を検知すると、その内容を実行し、また次の指示があるまで待機します。
+この時のコマンドの送り方ですが、RaspberryPiからGPIOコネクタで接続したGrovePiに[I2C](https://ja.wikipedia.org/wiki/I2C)というシリアル通信方法でGrovePi内のメモリにデータを書き込み、GrovePiに指示を与えます。GrovePiは、この書き込を検知すると、その内容を実行し、また次の指示があるまで待機します。
 
 これらの動作やプロトコルの仕様を理解するために、Grove超音センサー（距離測定モジュール）を例題に具体的にどのような通信が行われているかを説明します。
 
