@@ -13,7 +13,6 @@ GrovePi+（以下GrovePi）とRaspberryPiの通信のやり取りは、基本的
 下記Pythonコードは、GrovePiのデジタル・ポート（D4）に接続された超音波センサーの値を読み取り、センサーから障害物までの距離を表示するコード（スクリプト）です。
 
     from grovepi import *
-    # similar to loop() of Arduino
     pin = 4
     while True:
             print ultrasonicRead( pin )
