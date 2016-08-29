@@ -18,3 +18,12 @@
     > $ sudo apt-get install lsb-release 　<small>※lsbインストール済みの場合、この行は不要</small>
 
     > $ lsb_release -a
+
+## Pythonのバージョン確認
+
+    > $ python -V
+
+    > $ python3 -V
+
+
+
