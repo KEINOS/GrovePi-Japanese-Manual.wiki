@@ -4,6 +4,10 @@
 ## RaspberryPi3のBlurtoothアダプタ情報を調べる（Macアドレスやステータスなど）
     > $ hciconfig
 
+## 日本語フォントのインストール（ローケルを日本に設定しても四角い文字化けが発生する場合）
+    > $ sudo apt-get update
+    > $ sudo apt-get install fonts-takao ibus-mozc
+
 ## Raspbian OSのバージョン確認
 1. 簡易（メジャーバージョンのみ。8など）
 
