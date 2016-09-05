@@ -1,4 +1,4 @@
-## RaspberryPi3に接続されているUSB機器を調べる
+## RaspberryPiに接続されているUSB機器を調べる
     > pi@raspberrypi:~ $ lsusb
 
 ## RaspberryPiにカメラが接続されているか調べる
@@ -12,7 +12,7 @@
 * 参考リンク： https://www.raspberrypi.org/forums/viewtopic.php?t=46113&p=366890
 * 参考リンク： http://www.elinux.org/RPI_vcgencmd_usage
 
-## RaspberryPiにHDMIモニタが接続されているか確認する（モニタ電源のオン・オフ問わず）
+## RaspberryPiにHDMIディスプレイ（HDMIモニター）が接続されているか確認する（モニタ電源のオン・オフ問わず）
     > pi@raspberrypi:~ $ vcgencmd hdmi_status_show
     > hdmi_status_show=1
 
