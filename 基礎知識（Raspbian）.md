@@ -30,6 +30,12 @@
 
 * 参考リンク： https://forum.qt.io/topic/55732/raspberry-pi-hdmi-standby
 
+## GPIO（wiringPi）のバージョンを調べる
+RaspberryPiのGPIO（汎用入出力用の26本のピン）を制御するためのライブラリ"wiringPi"のバージョンを確認するためのコマンドです。
+
+    > pi@raspberrypi:~ $ gpio -v
+    > gpio version: 2.32
+
 ## RaspberryPiの電圧（ボルト数）を調べる
     > pi@raspberrypi:~ $ \
     > for id in core sdram_c sdram_i sdram_p ; do \
