@@ -1,8 +1,8 @@
 ## RaspberryPi3に接続されているUSB機器を調べる
-    > $ lsusb
+    > pi@raspberrypi:~ $ lsusb
 
 ## RaspberryPiにカメラが接続されているか調べる
-    > $ vcgencmd get_camera
+    > pi@raspberrypi:~ $ vcgencmd get_camera
     > supported=1 detected=1
 
 "supported=0" → RaspberryPiの設定でインターフェースのカメラが無効か有効か。"1"の場合は有効。
@@ -13,44 +13,75 @@
 * 参考リンク： http://www.elinux.org/RPI_vcgencmd_usage
 
 ## RaspberryPiにHDMIモニタが接続されているか確認する（モニタ電源のオン・オフ問わず）
-    > $ vcgencmd hdmi_status_show
+    > pi@raspberrypi:~ $ vcgencmd hdmi_status_show
     > hdmi_status_show=1
 
 ## RaspberryPiに接続されたモニタの電源（省エネモード／スタンバイモード）を入れたり消したりする
-    > $ vcgencmd display_power 0
-    > $ vcgencmd display_power 1
-    > $ vcgencmd display_power
+    > pi@raspberrypi:~ $ vcgencmd display_power 0
+    > pi@raspberrypi:~ $ vcgencmd display_power 1
+    > pi@raspberrypi:~ $ vcgencmd display_power
     > display_power=1
 
 * 参考リンク： https://forum.qt.io/topic/55732/raspberry-pi-hdmi-standby
 
+## RaspberryPiの電圧（ボルト数）を調べる
+    > pi@raspberrypi:~ $ \
+    > for id in core sdram_c sdram_i sdram_p ; do \
+    >     echo -e "$id:\t$(vcgencmd measure_volts $id)" ; \
+    > done
+    core:   volt=1.3125V
+    sdram_c:        volt=1.2000V
+    sdram_i:        volt=1.2000V
+    sdram_p:        volt=1.2250V
+
+* 参考リンク： http://www.elinux.org/RPI_vcgencmd_usage
+
+## RaspberryPiのCPU温度を取得する
+    > pi@raspberrypi:~ $ vcgencmd measure_temp
+    > temp=42.8'C
+
+Pythonでのサンプル・コード
+
+    import os
+    
+    # Return CPU temperature as a character string`
+    def getCPUtemperature():
+        res   = os.popen( 'vcgencmd measure_temp' ).readline()
+        temp1 = res.replace( "temp=" ,"" ).replace( "'C\n","" )
+        temp2 = int( float( temp1 ) )
+        return( temp2 )
+    
+    print getCPUtemperature()
+
+
 ## RaspberryPi3のBlurtoothアダプタ情報を調べる（Macアドレスやステータスなど）
-    > $ hciconfig
+    > pi@raspberrypi:~ $ hciconfig
 
 ## 日本語フォントのインストール（ローケルを日本に設定しても四角い文字化けが発生する場合）
-    > $ sudo apt-get update
-    > $ sudo apt-get install fonts-takao ibus-mozc
+    > pi@raspberrypi:~ $ sudo apt-get update
+    > pi@raspberrypi:~ $ sudo apt-get install fonts-takao ibus-mozc
 
 ## Raspbian OSのバージョン確認
 1. 簡易（メジャーバージョンのみ。8など）
 
-    > $ cat /etc/issue
+    > pi@raspberrypi:~ $ cat /etc/issue
 
 2. 通常（メジャー・マイナーバージョンのみ。8.0など）
 
-    > $ cat /etc/debian_version
+    > pi@raspberrypi:~ $ cat /etc/debian_version
 
 3. 詳細（Jessieなどのコードネーム含む）
+    > pi@raspberrypi:~ $ sudo apt-get install lsb-release
 
-    > $ sudo apt-get install lsb-release 　<small>※lsbインストール済みの場合、この行は不要</small>
+    > pi@raspberrypi:~ $ lsb_release -a
 
-    > $ lsb_release -a
+<small>※lsbインストール済みの場合、１行目は不要</small>
 
 ## Pythonのバージョン確認
 
-    > $ python -V
+    > pi@raspberrypi:~ $ python -V
 
-    > $ python3 -V
+    > pi@raspberrypi:~ $ python3 -V
 
 
 
