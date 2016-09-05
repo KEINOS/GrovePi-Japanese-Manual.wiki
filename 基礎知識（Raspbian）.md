@@ -16,9 +16,15 @@
     > pi@raspberrypi:~ $ vcgencmd hdmi_status_show
     > hdmi_status_show=1
 
-## RaspberryPiに接続されたモニタの電源（省エネモード／スタンバイモード）を入れたり消したりする
+## RaspberryPiに接続されたディスプレイ（モニター）の電源の状態を取得する
+    > pi@raspberrypi:~ $ vcgencmd display_power
+    > display_power=1
+
+## RaspberryPiに接続されたディスプレイ（モニター）の電源（省エネモード／スタンバイモード）を入れたり消したりする
     > pi@raspberrypi:~ $ vcgencmd display_power 0
+    > display_power=0
     > pi@raspberrypi:~ $ vcgencmd display_power 1
+    > display_power=1
     > pi@raspberrypi:~ $ vcgencmd display_power
     > display_power=1
 
