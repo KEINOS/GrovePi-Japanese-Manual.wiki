@@ -44,7 +44,7 @@ Pythonでのサンプル・コード
 
     import os
     
-    # Return CPU temperature as a character string`
+    # Return CPU temperature as a character string
     def getCPUtemperature():
         res   = os.popen( 'vcgencmd measure_temp' ).readline()
         temp1 = res.replace( "temp=" ,"" ).replace( "'C\n","" )
