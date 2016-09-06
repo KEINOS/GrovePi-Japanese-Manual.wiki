@@ -73,27 +73,46 @@ Pythonでのサンプル・コード
     > pi@raspberrypi:~ $ sudo apt-get update
     > pi@raspberrypi:~ $ sudo apt-get install fonts-takao ibus-mozc
 
+## システム情報の表示
+    > pi@raspberrypi:~ $ uname -a
+    > Linux raspberrypi 4.4.13-v7+ #894 SMP Mon Jun 13 13:13:27 BST 2016 armv7l GNU/Linux
+
 ## Raspbian OSのバージョン確認
 1. 簡易（メジャーバージョンのみ。8など）
 
     > pi@raspberrypi:~ $ cat /etc/issue
 
-2. 通常（メジャー・マイナーバージョンのみ。8.0など）
+    > Raspbian GNU/Linux 8 \n \l
+
+2. 通常（メジャー&amp;マイナーバージョンのみ。8.0など）
 
     > pi@raspberrypi:~ $ cat /etc/debian_version
 
-3. 詳細（Jessieなどのコードネーム含む）
+    > 8.0
+
+3. 詳細（JessieなどのOSのコードネーム含む）
     > pi@raspberrypi:~ $ sudo apt-get install lsb-release
 
     > pi@raspberrypi:~ $ lsb_release -a
+
+    > No LSB modules are available.
+
+    > Distributor ID:   Raspbian
+
+    > Description:      Raspbian GNU/Linux 8.0 (jessie)
+
+    > Release:          8.0
+
+    > Codename:         jessie
 
 <small>※lsbインストール済みの場合、１行目は不要</small>
 
 ## Pythonのバージョン確認
 
     > pi@raspberrypi:~ $ python -V
+    > Python 2.7.9
 
     > pi@raspberrypi:~ $ python3 -V
-
+    > Python 3.4.2
 
 
