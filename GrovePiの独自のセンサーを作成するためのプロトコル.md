@@ -28,7 +28,7 @@ GrovePi+（以下GrovePi）とRaspberryPiの通信のやり取りは、基本的
 
     pin = 4
     while True:
-            print ultrasonicRead( pin )
+        print ultrasonicRead( pin )
 
 下記は各行の処理内容ですが、上記コードを見て分かる方は次へ飛んで構いません。
 
