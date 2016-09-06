@@ -6,7 +6,7 @@ GrovePi, RaspberryPi, Arduinoなどを触っていると、あちこちで"I2C"�
 
 これが、よくわからない。
 
-シンプルに言えば「I2Cとは、半2重通信の同期型双方向シリアル・データ通信の規格」[*](http://www.generationrobots.com/en/content/50-analysing-i2c-communication-with-saleae-logic-analyser)なのですが、もっとわからないかも知れません。かいつまんで説明します。
+シンプルに言えば「I2Cとは、半2重通信の同期型双方向シリアル・データ通信の規格」[[*参考リンク](http://www.generationrobots.com/en/content/50-analysing-i2c-communication-with-saleae-logic-analyser)]なのですが、もっとわからないかも知れません。かいつまんで説明します。
 
 ## 半2重通信
 
