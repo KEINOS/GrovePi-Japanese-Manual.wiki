@@ -74,12 +74,13 @@ FAXを電話で受けてしまった事がある人は聞いたことがある�
 
 データ通信用に使われる配線を"**SDA**"（**S**erial**Da**ta）と記載し、同期用の配線には"**SCL**"（**S**erial**Cl**ock）と記載されます。電源が必要な場合は、さらに**Voltage**（プラス極）と**Ground**（マイナス極、アースとも言います）が加えられます。
 
-シンプルなセンサーを見ると、基盤の配線くち付近に"G,D,C,V"といったプリントがされていると思います。
-![](http://32414320wji53mwwch1u68ce.wpengine.netdna-cdn.com/wp-content/uploads/2015/11/Grove-Green-LED-800x800.jpg)
-* G → Ground。マイナス極
-* D → SDA。データ通信用
-* C → SCL。同期用
-* V → Voltage。プラス極
+<img src="http://32414320wji53mwwch1u68ce.wpengine.netdna-cdn.com/wp-content/uploads/2015/11/Grove-Green-LED-800x800.jpg" align="right" width="40%">
+シンプルなセンサーを見ると、基盤の配線くち付近に"G,D,C,V"といったプリントがされていると思います。所狭しな回路では略されて記載されることが多いのですが、下記は一般的な略です。
+
+* G/GND/GRND → Ground。マイナス極
+* D/SDA/SDAT → SDA。データ通信用
+* C/SCL/SCK/SCLK → SCL。同期用
+* V/VOL/VOLT → Voltage。プラス極
 
 回路の配線図を見ても最初は分からないことが多いと思いますが、まずはシリアル通信関係の箇所でSCLとSDAが出てきたら「こちらがデータを送受信するほう（SDA）で、こちらが同期用（SCL）なのね」と分かると思います。
 
