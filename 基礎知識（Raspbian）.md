@@ -44,7 +44,7 @@
     > pi@raspberrypi:~ $ vcgencmd display_power
     > display_power=1
 
-## RaspberryPiに接続されたディスプレイ（モニター）の電源（省エネモード／スタンバイモード）を入れたり消したりする
+## RaspberryPiに接続されたディスプレイ（モニター）への信号供給を切ったり入れたりする
     > pi@raspberrypi:~ $ vcgencmd display_power 0
     > display_power=0
     > pi@raspberrypi:~ $ vcgencmd display_power 1
