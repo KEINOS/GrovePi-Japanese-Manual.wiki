@@ -97,18 +97,25 @@ Pythonでのサンプル・コード
     > pi@raspberrypi:~ $ sudo apt-get update
     > pi@raspberrypi:~ $ sudo apt-get install fonts-takao ibus-mozc
 
-## システム情報の表示
+## システム情報の表示（ファームウェア/カーネルのバージョン確認）
     > pi@raspberrypi:~ $ uname -a
     > Linux raspberrypi 4.4.13-v7+ #894 SMP Mon Jun 13 13:13:27 BST 2016 armv7l GNU/Linux
 
-## Raspberry Piのバージョン確認（ハードウェア・リビジョンを表示する）
+## ファームウェアのアップデート
+    > pi@raspberrypi:~ $ sudo rbi-update
+
+RaspberryPiのファームウェアを特定のバージョンにアップグレード/ダウングレードしたい場合は、下記参考リンクを参照。
+* 参考リンク：https://github.com/Hexxeh/rpi-update
+
+
+## Raspberry Piのハードウェア・バージョン確認（リビジョンを表示する）
 
     > cat /proc/cpuinfo | grep 'Revision' | awk '{print $3}' | sed 's/^1000//'
     > a22082
 
 表示されたリビジョン・コードを元に[対応表](http://elinux.org/RPi_HardwareHistory#Board_Revision_History)を見て確認できます。上記"a22082"の場合は、"Raspberry Pi 3 Model B, PCB Revision 1.2, Memory 1024 MB"であることがわかります。
 
-* 参考リンク： http://elinux.org/RPi_HardwareHistory#Board_Revision_History
+* 対応表リンク： http://elinux.org/RPi_HardwareHistory#Board_Revision_History
 
 ## Raspbian OSのバージョン確認
 1. 簡易（メジャーバージョンのみ。8など）
@@ -139,6 +146,17 @@ Pythonでのサンプル・コード
     > Codename:         jessie
 
 <small>※lsbインストール済みの場合、１行目は不要</small>
+
+## RaspbianOSやパッケージの更新（アップデート）
+
+    > pi@raspberrypi:~ $ sudo apt-get update
+    > pi@raspberrypi:~ $ sudo apt-get upgrade
+
+updateによる更新で依存関係のなくなったものを削除しながらのupgradeを行いたい場合はdist-upgradeを利用する。
+    > pi@raspberrypi:~ $ sudo apt-get update
+    > pi@raspberrypi:~ $ sudo apt-get dist-upgrade
+
+* 参考URL: http://askubuntu.com/questions/222348/what-does-sudo-apt-get-update-do
 
 ## Pythonのバージョン確認
 
