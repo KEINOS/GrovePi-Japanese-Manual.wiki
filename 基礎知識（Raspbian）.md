@@ -15,12 +15,12 @@
 ## RaspberryPiに接続されているI2Cデバイスから値を取得する
 例えばGPIO（汎用入出力、26ピン）に接続したセンサー（I2Cデバイス）のアドレスが"0x23"の場合、Pythonコードは下記のようになります。（光センサー=GY30）
 
-    > import smbus
-    > 
-    > bus  = smbus.SMBus( 1 )
-    > addr = 0x23
-    > luxRead = bus.read_i2c_block_data( addr,0x11 )
-    > print( "Lux: " + str( luxRead[1] * 10 ) )
+    import smbus
+    
+    bus  = smbus.SMBus( 1 )
+    addr = 0x23
+    luxRead = bus.read_i2c_block_data( addr,0x11 )
+    print( "Lux: " + str( luxRead[1] * 10 ) )
 
 ## RaspberryPiに接続されているUSB機器を調べる
     > pi@raspberrypi:~ $ lsusb
