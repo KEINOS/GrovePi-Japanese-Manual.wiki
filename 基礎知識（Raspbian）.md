@@ -54,6 +54,11 @@
 
 * 参考リンク： https://forum.qt.io/topic/55732/raspberry-pi-hdmi-standby
 
+## RaspberryPiの各種設定を行う
+CUIモードで利用している場合に、コマンド・ラインからの設定
+    > pi@raspberrypi:~ $ sudo raspi-config
+
+
 ## GPIO（wiringPi）のバージョンを調べる
 RaspberryPiのGPIO（汎用入出力用の26本のピン）を制御するためのライブラリ"wiringPi"のバージョンを確認するためのコマンドです。
 
