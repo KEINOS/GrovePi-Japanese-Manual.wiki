@@ -101,6 +101,15 @@ Pythonでのサンプル・コード
     > pi@raspberrypi:~ $ uname -a
     > Linux raspberrypi 4.4.13-v7+ #894 SMP Mon Jun 13 13:13:27 BST 2016 armv7l GNU/Linux
 
+## Raspberry Piのバージョン確認（ハードウェア・リビジョンを表示する）
+
+    > cat /proc/cpuinfo | grep 'Revision' | awk '{print $3}' | sed 's/^1000//'
+    > a22082
+
+表示されたリビジョン・コードを元に[対応表](http://elinux.org/RPi_HardwareHistory#Board_Revision_History)を見て確認できます。上記"a22082"の場合は、"Raspberry Pi 3 Model B, PCB Revision 1.2, Memory 1024 MB"であることがわかります。
+
+* 参考リンク： http://elinux.org/RPi_HardwareHistory#Board_Revision_History
+
 ## Raspbian OSのバージョン確認
 1. 簡易（メジャーバージョンのみ。8など）
 
