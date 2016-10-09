@@ -94,6 +94,31 @@ Pythonでのサンプル・コード
     
     print getCPUtemperature()
 
+## RaspberryPiの現在のCPU速度（CPUの周波数）を確認する
+    > pi@raspberrypi:~ $ cat /sys/devices/system/cpu/cpu0/cpufreq/scaling_cur_freq
+    600000
+
+    上記は600MHz。CPU使用率が最大になると値は1300000（1.3GHz）になります。
+
+## RaspberryPi3のCPUやCPUをオーバークロックする
+
+    /boot/config.txt で"arm_freq"や"gpu_freq"の値を変える
+
+    arm_freq=1400    CPUを1.4GHzで動かす
+    gpu_freq=450     GPUを450MHzで動かす
+
+* 参考リンク： [https://www.youtube.com/watch?v=3B3AnuOmRcQ](https://www.youtube.com/watch?v=3B3AnuOmRcQ)
+* RasPi3はオーバークロックは動作保証外です。
+
+## RaspberryPi3のCPUが必要な電圧を変える
+
+    /boot/config.txt で"over_voltage"の値を変える
+
+    over_voltage=0    1.2VでCPUを動かす（デフォルト値）
+    over_voltage=1    1.225VでCPUを動かす（+0.025）
+    over_voltage=2    1.25VでCPUを動かす（+0.025）
+    over_voltage=3    1.275VでCPUを動かす（+0.025）
+    over_voltage=4    1.3VでCPUを動かす（+0.025）
 
 ## RaspberryPi3のBlurtoothアダプタ情報を調べる（Macアドレスやステータスなど）
     > pi@raspberrypi:~ $ hciconfig
