@@ -9,16 +9,11 @@ Raspbianには標準でNode.jsがインストールされており、`node`コ�
     > pi@raspberrypi:~ $ node -v
     > v7.0.0
 
-## バージョン確認方法
->  pi@raspberrypi:~ $ node -v
->  v7.0.0
-
 ## インストール方法
-　　　　> sudo apt-get install -y nodejs npm
-　　　　> sudo npm cache clean
-　　　　> sudo npm install n -g
-　　　　> sudo n stable
-
+    > sudo apt-get install -y nodejs npm
+    > sudo npm cache clean
+    > sudo npm install n -g
+    > sudo n stable
 
 ＊ 参考： http://qiita.com/seibe/items/36cef7df85fe2cefa3ea
 * 参考： http://parashuto.com/rriver/tools/updating-node-js-and-npm
