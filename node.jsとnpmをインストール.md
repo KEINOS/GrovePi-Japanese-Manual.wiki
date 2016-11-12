@@ -6,8 +6,8 @@ Raspbianには標準でNode.jsがインストールされており、`node`コ�
 また、クライアント・ブラウザとWebsocket通信を行う時に必要なwebsocket.ioのインストールにも必要な`npm`も一緒にインストールします。
 
 ## バージョン確認方法
-　　　　> pi@raspberrypi:~ $ node -v
-　　　　> v7.0.0
+>  pi@raspberrypi:~ $ node -v
+>  v7.0.0
 
 ## インストール方法
 　　　　> sudo apt-get install -y nodejs npm
