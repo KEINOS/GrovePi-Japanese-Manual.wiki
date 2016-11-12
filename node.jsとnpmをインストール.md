@@ -13,7 +13,8 @@ Raspbianには標準でNode.jsがインストールされており、`node`コ�
 > sudo npm install n -g
 > sudo n stable
 
----
 ＊ 参考： http://qiita.com/seibe/items/36cef7df85fe2cefa3ea
+
 * 参考： http://parashuto.com/rriver/tools/updating-node-js-and-npm
+
 * 参考文献： http://qiita.com/setouchi/items/437e4b62e4210871496f
