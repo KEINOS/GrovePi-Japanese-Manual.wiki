@@ -15,6 +15,9 @@ Raspbianには標準でNode.jsがインストールされており、`node`コ�
 　　　　> sudo npm install n -g
 　　　　> sudo n stable
 
+## RaspberryPiのCPU温度を取得する
+    > pi@raspberrypi:~ $ vcgencmd measure_temp
+    > temp=42.8'C
 
 ＊ 参考： http://qiita.com/seibe/items/36cef7df85fe2cefa3ea
 * 参考： http://parashuto.com/rriver/tools/updating-node-js-and-npm
