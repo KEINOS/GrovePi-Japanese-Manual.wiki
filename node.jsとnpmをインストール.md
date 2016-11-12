@@ -5,6 +5,10 @@ Raspbianには標準でNode.jsがインストールされており、`node`コ�
 
 また、クライアント・ブラウザとWebsocket通信を行う時に必要なwebsocket.ioのインストールにも必要な`npm`も一緒にインストールします。
 
+## Node.jsのバージョン確認方法
+    > pi@raspberrypi:~ $ node -v
+    > v7.0.0
+
 ## バージョン確認方法
 >  pi@raspberrypi:~ $ node -v
 >  v7.0.0
@@ -15,9 +19,6 @@ Raspbianには標準でNode.jsがインストールされており、`node`コ�
 　　　　> sudo npm install n -g
 　　　　> sudo n stable
 
-## RaspberryPiのCPU温度を取得する
-    > pi@raspberrypi:~ $ vcgencmd measure_temp
-    > temp=42.8'C
 
 ＊ 参考： http://qiita.com/seibe/items/36cef7df85fe2cefa3ea
 * 参考： http://parashuto.com/rriver/tools/updating-node-js-and-npm
