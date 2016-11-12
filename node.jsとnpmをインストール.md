@@ -9,9 +9,13 @@ Raspbianには標準でNode.jsがインストールされており、`node`コ�
 また、クライアント・ブラウザとWebsocket通信を行う時に必要なwebsocket.ioのインストールにも必要な`npm`も一緒にインストールします。
 
 > sudo apt-get install -y nodejs npm
+
 > sudo npm cache clean
+
 > sudo npm install n -g
+
 > sudo n stable
+
 
 ＊ 参考： http://qiita.com/seibe/items/36cef7df85fe2cefa3ea
 * 参考： http://parashuto.com/rriver/tools/updating-node-js-and-npm
