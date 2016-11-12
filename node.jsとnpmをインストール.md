@@ -1,6 +1,7 @@
 # RaspbianのNode.jsの再インストールとnpmのインストール
 
-Raspbianには標準でNode.jsがインストールされており、`node`コマンドも使えるのですが、バージョンが古く`sudo apt-get install nodejs`や｀sudo apt-get update`を行ってもバージョンがv7.0.0（2016/11/13現在のバージョン）より古いままの場合があります。
+Raspbianには標準でNode.jsがインストールされており、`node`コマンドも使えるのですが、バージョンが古く`sudo apt-get install nodejs`や
+`sudo apt-get update`を行ってもバージョンがv7.0.0（2016/11/13現在のバージョン）より古いままの場合があります。
 
 また、クライアント・ブラウザとWebsocket通信を行う時に必要なwebsocket.ioのインストールにも必要な`npm`も一緒にインストールします。
 
