@@ -196,4 +196,7 @@ updateによる更新で依存関係のなくなったものを削除しなが�
     > pi@raspberrypi:~ $ python3 -V
     > Python 3.4.2
 
+## スピーカーのテスト音の発信（サイン波音を鳴らす）
+
+    > speaker-test -t sine -f 800
 
